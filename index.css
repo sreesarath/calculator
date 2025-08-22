@@ -1,0 +1,64 @@
+.button {
+  width: 60px;  
+  height: 60px;
+  margin: 20px;  
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  font-size: 20px;        
+  padding: 0; 
+  font-weight: bold;            
+}
+.button:hover{
+    background-color: rgb(191, 190, 190);
+}
+.Operators{
+    width: 60px;  
+  height: 60px;
+  margin: 20px;  
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  font-size: 20px;        
+  padding: 0;   
+  background-color: black;
+  color: #ffffffff;
+  font-weight: bold;
+
+}
+.Operators:hover{
+    background-color: rgb(33, 32, 32);
+}
+#Coperator{
+      width: 60px;  
+  height: 60px;
+  margin: 20px;  
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  font-size: 20px;        
+  padding: 0;   
+    background-color: red;
+    color: #ffffffff;
+  font-weight: bold;
+
+}
+#Coperator:hover{
+    background-color: rgb(243, 36, 36);
+}
+#Dltoperator{
+     width: 60px;  
+  height: 60px;
+  margin: 20px;  
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  font-size: 20px;        
+  padding: 0;   
+    background-color: rgb(0, 221, 255);
+    color: #000000;
+  font-weight: bold;
+}
+#Dltoperator:hover{
+     background-color: rgb(97, 234, 255);
+}
